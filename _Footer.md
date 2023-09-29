@@ -1,2 +1,2 @@
 
-**Copyright 2023 `All Rights Reserved`**
+**`Copyright 2023 All Rights Reserved`**
